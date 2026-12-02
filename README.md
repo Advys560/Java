@@ -14,6 +14,11 @@ En una base de datos nueva se crean las cuentas de demostración `admin`
 desde la pantalla de acceso.
 
 
-link del video
+##link del video
 
 https://youtu.be/2RlennSOOF4
+##Integrantes
+Samuel Morales
+Cesar Candela
+Jeronimo Pulgarin
+Esteban Valcarcel
