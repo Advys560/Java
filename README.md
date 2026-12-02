@@ -12,3 +12,8 @@ usar otra ubicación, define la propiedad JVM `biblioteca.db.path`.
 En una base de datos nueva se crean las cuentas de demostración `admin`
 (`admin123`) y `empleado` (`emp456`); también se pueden registrar usuarios
 desde la pantalla de acceso.
+
+
+link del video
+
+https://youtu.be/2RlennSOOF4
